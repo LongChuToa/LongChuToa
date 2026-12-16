@@ -1,54 +1,98 @@
-```
-__          __        ______         _                _____          ____          __  __         ______ 
-\ \        / /       |  ____|       | |              / ____|        / __ \        |  \/  |       |  ____|
- \ \  /\  / /        | |__          | |             | |            | |  | |       | \  / |       | |__   
-  \ \/  \/ /         |  __|         | |             | |            | |  | |       | |\/| |       |  __|  
-   \  /\  /          | |____        | |____         | |____        | |__| |       | |  | |       | |____ 
-    \/  \/           |______|       |______|         \_____|        \____/        |_|  |_|       |______|
 
-```
 
-# Introduction
-_Hi everyone, I'm Hoang Long, a third-year Computer Science and Engineering student at HCMUT. I’m passionate about becoming a game developer, but for practical reasons, my career goal is to work in backend engineering or cybersecurity._
+# 🎮 Hoang Long | LongChuToa
 
-For my CV, [check this](CVs.pdf)
+### Aspiring Game Developer & Game Designer
 
-# Tech Stack
+Fourth-year Computer Science student at HCMUT, Vietnam.
 
-## ⚙️ Backend
+*Design engaging experiences. Build gameplay systems. Playtest, iterate, repeat.*
 
-![C++](https://img.shields.io/badge/C++-9C4300?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-AB6C37?style=for-the-badge&logo=python)
-![Golang](https://img.shields.io/badge/Golang-D82B00?style=for-the-badge&logo=go)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
+[![Resume](https://img.shields.io/badge/Resume-PDF-7AA2F7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](CVs.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/long-cao-vu-hoang-489883356/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hoanglongcaovu@gmail.com)
 
-## 🎨 Frontend
+![Profile Views](https://komarev.com/ghpvc/?username=LongChuToa&color=7AA2F7&style=flat-square)
 
-![html](https://img.shields.io/badge/HTML5-F2CC0E?style=for-the-badge&logo=html5)
-![css](https://img.shields.io/badge/CSS3-669933?style=for-the-badge&logo=css)
-![js](https://img.shields.io/badge/JavaScript-1E36F7?style=for-the-badge&logo=javascript)
-![figma](https://img.shields.io/badge/FIGMA-1EC2F2?style=for-the-badge&logo=figma)
-![react](https://img.shields.io/badge/react-FB8261?style=for-the-badge&logo=react)
-
-## 🗄️ Database
-
-![psql](https://img.shields.io/badge/PostgreSQL-E1B941?style=for-the-badge&logo=postgresql)
-![mysql](https://img.shields.io/badge/MySQL-F29111?style=for-the-badge&logo=mysql)
-
-## 🔧 Tools
-
-![docker](https://img.shields.io/badge/Docker-ED7B24?style=for-the-badge&logo=docker)
-![git](https://img.shields.io/badge/Git-32D2F0?style=for-the-badge&logo=git)
-![unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity)
+</div>
 
 ---
 
-# Hobbies
+## 🕹️ About Me
 
-_My only passionate is gaming, nothing else_
+I'm a Computer Science student passionate about making games and understanding what makes them fun. I enjoy working at the intersection of gameplay programming, game design, and software engineering.
 
-# Contact
-[![email](https://img.shields.io/badge/email-35DCEA?style=for-the-badge&logo=gmail)](mailto:hoanglongcaovu@gmail.com)
-[![fb](https://img.shields.io/badge/facebook-FFA108?style=for-the-badge&logo=facebook)](https://www.facebook.com/h0aNg.lOn9)
-[![linkedin](https://img.shields.io/badge/Linkedin-C2660A?style=for-the-badge)](https://www.linkedin.com/in/long-cao-vu-hoang-489883356/)
-[![instagram](https://img.shields.io/badge/instagram-00FF96?style=for-the-badge&logo=instagram)](https://www.instagram.com/h0ang.lon9/)
+- **Game Development:** Gameplay programming, reusable systems, and 2D games.
+- **Game Design:** Core gameplay loops, combat mechanics, progression, and difficulty balancing.
+- **Currently Exploring:** Mobile casual and puzzle games, level design, and player experience.
+- **Open To:** Game Developer and Game Designer internship opportunities.
+
+---
+
+## 🧰 Developer Toolkit
+
+### Game Development
+
+![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Aseprite](https://img.shields.io/badge/Aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white)
+
+### Software Engineering
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Tools & Prototyping
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+---
+
+## 📊 Player Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=LongChuToa&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&hide_rank=true" />
+
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LongChuToa&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=LongChuToa&theme=tokyonight&hide_border=true)](https://github.com/LongChuToa)
+
+</div>
+
+### 📈 Activity Graph
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=LongChuToa&theme=tokyo-night&hide_border=true&area=true)](https://github.com/LongChuToa)
+
+---
+
+## 👾 Beyond the Code
+
+I enjoy playing games, but I also enjoy understanding how they work.
+
+From action roguelites to casual puzzle games, I'm interested in exploring gameplay mechanics, progression systems, level design, and the decisions that shape a player's experience.
+
+---
+
+## 📡 Let's Connect
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hoanglongcaovu@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/long-cao-vu-hoang-489883356/)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/h0aNg.lOn9)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/h0ang.lon9/)
+
+---
+
+**Thanks for visiting. See you in the next level!**
+
+</div>
