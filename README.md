@@ -70,7 +70,7 @@ I'm a Computer Science student passionate about making games and understanding w
 
 ### 📈 Activity Graph
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=LongChuToa&theme=tokyo-night&hide_border=true&area=true)](https://github.com/LongChuToa)
+![Activity Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LongChuToa&theme=tokyonight)
 
 ---
 
