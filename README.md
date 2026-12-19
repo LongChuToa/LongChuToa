@@ -4,7 +4,8 @@
 
 Fourth-year Computer Science student at HCMUT, Vietnam.
 
-[![Resume](https://img.shields.io/badge/Resume-PDF-7AA2F7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](CVs.pdf)
+[![Software Developer CV](https://img.shields.io/badge/Resume-Software_Developer-7AA2F7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](CV_CaoVuHoangLong.pdf)
+[![Game Developer CV](https://img.shields.io/badge/Resume-Game_Developer-9ECE6A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](CV_CaoVuHoangLong_GameDeveloper.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/long-cao-vu-hoang-489883356/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hoanglongcaovu@gmail.com)
 
@@ -35,7 +36,6 @@ I enjoy solving technical problems, designing maintainable systems, and turning 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -51,7 +51,6 @@ I enjoy solving technical problems, designing maintainable systems, and turning 
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
